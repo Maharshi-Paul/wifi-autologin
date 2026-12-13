@@ -19,7 +19,19 @@ It only logs in with **your own** credentials, exactly like the browser does. It
 
 Disconnect and reconnect to the WiFi so the login page opens. The address bar will look like `http://192.0.2.1:8090/...`. The `host:port` part is your gateway.
 
-## Windows
+## Windows (easy install, no commands)
+
+1. Download this repo as a ZIP (green **Code** button, then **Download ZIP**) and extract it.
+2. Open the `windows` folder and double-click **`setup.bat`**.
+3. Answer the questions: paste the portal address from your browser bar, then enter your ID and password (typing is hidden). You can add a second account if you have one.
+
+That's it. It saves your settings, starts auto-login immediately, starts it again every time you sign in to Windows, and puts Desktop shortcuts for **WiFi - Account 1**, **WiFi - Account 2** (if you added one) and **WiFi - Log out**.
+
+To change your details, run `setup.bat` again. To remove everything, double-click **`uninstall.bat`**.
+
+Notes: Windows may show a "Windows protected your PC" notice for `.bat` files downloaded from the internet. Choose **More info, Run anyway**, and read the scripts first if you want to check them. Your password is saved as a user environment variable (plain text in your Windows profile), so use this on your own computer only.
+
+## Windows (manual setup)
 
 ```powershell
 # one time: save config as user environment variables, then open a NEW PowerShell window
